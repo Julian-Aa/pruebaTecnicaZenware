@@ -1,0 +1,6 @@
+co/zenware/catalogo/WebAppExceptionMapper.class
+co/zenware/catalogo/ConstraintViolationMapper.class
+co/zenware/catalogo/ErrorResponse.class
+co/zenware/catalogo/ProductoResource.class
+co/zenware/catalogo/Producto.class
+co/zenware/catalogo/ProductoService.class
